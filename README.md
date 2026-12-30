@@ -21,10 +21,8 @@ Academic Hub is a concept-level education platform interface for managing course
 ## Repository contents
 
 ```text
-AdminDashboard.tsx      Dashboard UI and mock admin interactions
-CourseManagement.tsx    Course-management interface module
-ProjectConfig.ts        Shared project configuration and types
-BackendServices.cs      Authentication/service example
+frontend/academic-hub/   React + TypeScript modules (pages, API client, routes, types)
+backend/src/             C# service examples (DTOs, interfaces, JWT, auth controller)
 ```
 
 ## Important note
